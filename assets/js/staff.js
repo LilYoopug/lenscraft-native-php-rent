@@ -1,0 +1,2 @@
+window.LensCraft = window.LensCraft || {};
+

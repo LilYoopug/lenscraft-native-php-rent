@@ -1,0 +1,9 @@
+.mysql-data/
+.mysql-tmp/
+.mysql.sock
+.mysql.pid
+/uploads/
+/assets/images/.DS_Store
+*.log
+*.tmp
+/.phpunit.result.cache
